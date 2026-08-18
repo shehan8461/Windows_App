@@ -11,7 +11,7 @@ namespace WinFormsApp1
     {
         // ─── Change the Server value to match YOUR SQL Server instance name ────
         public static readonly string ConnectionString =
-            @"Server=.\SQLEXPRESS;Database=Student;Integrated Security=True;TrustServerCertificate=True;";
+            @"Server=DESKTOP-OJAU9JV;Database=Student;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;";
 
         public static SqlConnection GetConnection()
         {
